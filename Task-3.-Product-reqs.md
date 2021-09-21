@@ -27,32 +27,31 @@ Value Proposition Canvases
 ==========================
 * Value proposition canvas for Lena
 
-<img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Value%20proposition%20canvas%20for%20Elena.jpg" width="100%" alt="Value proposition canvas for Lena" />
+![Value proposition canvas for Lena](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Value%20proposition%20canvas%20for%20Elena.jpg)
 
 * Value proposition canvas for Sergey
 
-<img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Value%20proposition%20canvas%20for%20Sergay.jpg" width="100%" alt="Value proposition canvas for Sergey" />
+![Value proposition canvas for Sergey](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Value%20proposition%20canvas%20for%20Sergay.jpg)
 
 Jobs map
 ========
 * Jobs map for Lena
 
-<img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Job%20Map%20Elena.jpg" width="100%" alt="Value proposition canvas for Lena" />
+![Value proposition canvas for Lena](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Job%20Map%20Elena.jpg)
 
 * Jobs map for Sergey
 
-<img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Job%20Map%20Sergey.jpg" width="100%" alt="Value proposition canvas for Sergey" />
-
+![Value proposition canvas for Sergey](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Job%20Map%20Sergey.jpg)
 
 Prototype UI (wireframes)
 =========================
 * looking at street while learning new facts
 
-<img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Prototype%20Facts.jpg" width="100%" alt="Prototype UI of looking at street while learning new facts" />
+![Prototype UI of looking at street while learning new facts](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Prototype%20Facts.jpg)
 
 * taking a quiz
 
-<img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Prototype%20Quiz.jpg" width="100%" alt="Prototype UI of taking a quiz" />
+![Prototype UI of taking a quiz](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/Prototype%20Quiz.jpg)
 
 Story Map
 =========
