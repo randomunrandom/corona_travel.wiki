@@ -4,7 +4,10 @@ the presentation is available [in this repo](https://github.com/randomunrandom/c
 
 personas
 ========
-
+* Elena
+![Picture of Elena](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/persona%20Elena.jpg)
+* Sergey
+![Picture of Sergey](https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/persona%20Sergey.jpg)
 cjm
 ===
 
