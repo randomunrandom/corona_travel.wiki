@@ -9,7 +9,9 @@ personas
 <img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/persona%20Elena.jpg" width="20%" alt="Picture of Lena" />
 
 21 y. o.
+
 Software engineer student
+
 work as C++ developer
 
 Lena wants to go to Spain but the country is closed
@@ -20,7 +22,9 @@ Lena wants to go to Spain but the country is closed
 <img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/persona%20Sergey.jpg" width="40%" alt="Picture of Sergey" />
 
 has 5 kids
+
 does not have money to travel with family
+
 has money to travel by himself but doesn't have anyone to watch after the kids
 
 Value Proposition Canvases
