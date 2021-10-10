@@ -11,10 +11,13 @@
 
 # Alternative scenarios
 ## Scenario 1
-If on step 4 user does not click the button for playing audio, the audio is not played.
+If on step 3 user does not click any area in the 3D map the system does not show the user the media of the other places in the map.
 
 ## Scenario 2
-If on step 5 user does not choose option for experiencing an excursion, the system does not start displaying the media and playing the audio for the excursion.
+If on step 4 user does not click the button for playing audio, the audio is not played.
 
 ## Scenario 3
+If on step 5 user does not choose option for experiencing an excursion, the system does not start displaying the media and playing the audio for the excursion.
+
+## Scenario 4
 Ifon step 7 user declines the offer to have a quiz the system does not show the questions for quiz and redirects the user to the main page immediately.
