@@ -9,7 +9,7 @@
 8. User selects his answers for the quiz and submits his answers. The system shows the user's results of the quiz and the correct answer for the questions.
 9. User clicks the button in his profile to see his quiz results. The system displays the statistics on all the quizes passed by the user.
 
-#Alternative scenarios
+# Alternative scenarios
 ## Scenario 1
 If on step 4 user does not click the button for playing audio, the audio is not played.
 
