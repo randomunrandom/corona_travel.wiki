@@ -8,3 +8,13 @@
 7. User accepts the offer to have quiz. The system shows the list of questions for the quiz.
 8. User selects his answers for the quiz and submits his answers. The system shows the user's results of the quiz and the correct answer for the questions.
 9. User clicks the button in his profile to see his quiz results. The system displays the statistics on all the quizes passed by the user.
+
+#Alternative scenarios
+## Scenario 1
+If on step 4 user does not click the button for playing audio, the audio is not played.
+
+## Scenario 2
+If on step 5 user does not choose option for experiencing an excursion, the system does not start displaying the media and playing the audio for the excursion.
+
+## Scenario 3
+Ifon step 7 user declines the offer to have a quiz the system does not show the questions for quiz and redirects the user to the main page immediately.
