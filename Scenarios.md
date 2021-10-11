@@ -1,23 +1,34 @@
-# Main scenario
+# Main scenarios
+## Main scenario 1
 1. User decides to take a virtual journey. The system shows the list of available destinations.
 2. User chooses the destination for virtual journey. The system redirects the user to the 3D map where the facts about the destination are displayed.
-3. User sees 3D Media of a place, clicks on any point of the area. The map shows the views of the selected place in map.
-4. User sees the button for playing audio of the place and clicks the button. The system plays the corresponding audio.
-5. User sees a place for excursion in the map and chooses to option to experience an excursion. The system displays the photos of the place for excursion and plays audioguide for the excursion.
-6. User wants to finish his virtual journey and clicks the button "Finish journey". The system stops displaying the media of the plays and offers the user to have quiz about his virtual journey.
-7. User accepts the offer to have quiz. The system shows the list of questions for the quiz.
-8. User selects his answers for the quiz and submits his answers. The system shows the user's results of the quiz and the correct answer for the questions.
-9. User clicks the button in his profile to see his quiz results. The system displays the statistics on all the quizes passed by the user.
+
+## Main scenario 2
+User sees 3D Media of a place, clicks on any point of the area. The map shows the views of the selected place in map.
+
+## Main scenario 3
+User sees the button for playing audio of the place and clicks the button. The system plays the corresponding audio.
+
+## Main scenario 4
+User sees a place for excursion in the map and chooses to option to experience an excursion. The system displays the photos of the place for excursion and plays audioguide for the excursion.
+
+## Main scenario 5
+1. User wants to finish his virtual journey and clicks the button "Finish journey". The system stops displaying the media of the plays and offers the user to have quiz about his virtual journey.
+2. User accepts the offer to have quiz. The system shows the list of questions for the quiz.
+3. User selects his answers for the quiz and submits his answers. The system shows the user's results of the quiz and the correct answer for the questions.
+
+## Main scenario 6
+User clicks the button in his profile to see his quiz results. The system displays the statistics on all the quizes passed by the user.
 
 # Alternative scenarios
-## Scenario 1
-If on step 3 user does not click any area in the 3D map the system does not show the user the media of the other places in the map.
-
 ## Scenario 2
-If on step 4 user does not click the button for playing audio, the audio is not played.
+If in main scenario 2 user does not click any area in the 3D map the system does not show the user the media of the other places in the map.
 
 ## Scenario 3
-If on step 5 user does not choose option for experiencing an excursion, the system does not start displaying the media and playing the audio for the excursion.
+If in main scenario 4 user does not choose option for experiencing an excursion, the system does not start displaying the media and playing the audio for the excursion.
 
 ## Scenario 4
-Ifon step 7 user declines the offer to have a quiz the system does not show the questions for quiz and redirects the user to the main page immediately.
+If in main scenario 3 user does not click the button for playing audio, the audio is not played.
+
+## Scenario 5
+If in main scenario 5 user declines the offer to have a quiz the system does not show the questions for quiz and redirects the user to the main page immediately.
