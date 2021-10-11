@@ -21,6 +21,9 @@ User sees a place for excursion in the map and chooses to option to experience a
 User clicks the button in his profile to see his quiz results. The system displays the statistics on all the quizes passed by the user.
 
 # Alternative scenarios
+## Scenario 1
+If in main scenario 1 user does not want to take virtual journey the home page of the system is displayed.
+
 ## Scenario 2
 If in main scenario 2 user does not click any area in the 3D map the system does not show the user the media of the other places in the map.
 
