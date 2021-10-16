@@ -5,6 +5,7 @@ Our goal is to allow users to travel online from home via any device of their li
 ![use case](https://github.com/randomunrandom/corona_travel/blob/main/Task5/Class%20Diagram.png)
 
 # Main scenarios
+We have separate wiki [page](https://github.com/randomunrandom/corona_travel/wiki/Scenarios)
 
 # Interaction analysis
 ![cards](https://github.com/randomunrandom/corona_travel/blob/main/Task6/Interaction%20analysis.JPG)
