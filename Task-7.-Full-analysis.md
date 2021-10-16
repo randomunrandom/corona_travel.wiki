@@ -54,3 +54,6 @@ As a result I have done it and enjoyed my life :)
 
 # Final class diagram
 ![class diagram](https://github.com/randomunrandom/corona_travel/blob/main/Task6/Class%20Diagram.png)
+
+# Detailed behaviour
+![detailed behaviour](https://github.com/randomunrandom/corona_travel/blob/main/Task7/Activity%20diagram.png)
