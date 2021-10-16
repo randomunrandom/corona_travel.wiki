@@ -46,4 +46,5 @@ Included not from description or story, but as a logical counterpart to above
 | Journey     | SIOAU     | name, date started, list of places, list of quizes | create, add place, remove place, add quiz, remove quiz, postpone |
 | Quiz        | SIOAUT    | list of facts, name, author                        | solve, create, add fact                                          |
 
-
+# Domain model diagram
+![class diagram](https://github.com/randomunrandom/corona_travel/blob/main/Task5/use%20case.png)
