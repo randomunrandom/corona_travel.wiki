@@ -19,6 +19,8 @@ So that I will be recharged for the next day
 So that I will gain knowledge and experience
 
 As a result I have done it and enjoyed my life :) 
+# Use case diagram
+![use case](https://github.com/randomunrandom/corona_travel/blob/main/Task5/use%20case.png)
 
 # Class candidates
 Based on description and user story in [Task3](https://github.com/randomunrandom/corona_travel/blob/c0231f534defd03539edac0142a58a1222940785/Task%203.%20Product%20definition.pptx)
