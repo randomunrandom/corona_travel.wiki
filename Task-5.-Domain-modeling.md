@@ -47,4 +47,4 @@ Included not from description or story, but as a logical counterpart to above
 | Quiz        | SIOAUT    | list of facts, name, author                        | solve, create, add fact                                          |
 
 # Domain model diagram
-![class diagram](https://github.com/randomunrandom/corona_travel/blob/main/Task5/use%20case.png)
+![class diagram](https://github.com/randomunrandom/corona_travel/blob/main/Task5/Class%20Diagram.png)
