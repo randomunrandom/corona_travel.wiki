@@ -14,7 +14,6 @@ work as C++ developer
 
 Lena wants to go to Spain but the country is closed
 
-
 * Sergey
 
 <img src="https://github.com/randomunrandom/corona_travel/blob/f1f58be67e913d61fe372e9691ec23e369d3d59c/persona%20Sergey.jpg" width="40%" alt="Picture of Sergey" />
@@ -51,6 +50,16 @@ As a result I have done it and enjoyed my life :)
 
 # Interaction analysis
 ![cards](https://github.com/randomunrandom/corona_travel/blob/main/Task6/Interaction%20analysis.JPG)
+
+| Use case             | Cooperation name         | Used roles                                                     | Candidate classes  |
+| ---------------------| -------------------------|----------------------------------------------------------------|--------------------|
+| Choose Journey       | Choose and view Journey  | User - actor, Journey - provider                               | User, Journey      |
+| Choose Journey       | View Place               | User - actor, Place - provider                                 | User, Place        |
+| Move on 3D Map       | Moving on Place          | User - actor, Map - media provider, Place - storage            | User, Place, Map   |
+| Read facts           | Showing facts            | User - actor, Fact - information, Place - storage              | User, Place, Fact  |
+| Listen to the sounds | Playing sounds           | User - actor, Audio - info, Place - storage                    | User, Place, Audio |
+| Have a quiz          | Solving quiz             | User - actor, Fact - information, Quiz - storing links between | User, Fact, Quiz   |
+| View quiz results    | View results             | User - actor, System - storage and provider                    | User, System       |
 
 # Final class diagram
 ![class diagram](https://github.com/randomunrandom/corona_travel/blob/main/Task6/Class%20Diagram.png)
