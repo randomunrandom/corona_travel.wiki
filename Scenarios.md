@@ -20,6 +20,9 @@ User sees a place for excursion in the map and chooses to option to experience a
 ## Main scenario 6
 User clicks the button in his profile to see his quiz results. The system displays the statistics on all the quizes passed by the user.
 
+## Main scenario 7
+Administrator decides to add new place to the app. He adds place to the database and in order to find facts for new place he requests fact searcher via API. Facts are saved in database with relevant attributes.
+
 # Alternative scenarios
 ## Scenario 1
 In main scenario 1 user does not want to take virtual journey. The home page of the system is displayed.
