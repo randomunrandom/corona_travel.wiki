@@ -42,7 +42,7 @@ On a page fact_searcher - GET /fact/{factID} - get info about the fact to check 
 
 # Physical schemas for Mongo DB
 ## Fact
-```json
+```
 {
 description*	string
 title: description
@@ -54,7 +54,7 @@ pos*	Position{...}Jump to definition
 ```
 
 ## Place
-```json
+```
 {
 place_id*	string
 title: Place Id
@@ -68,7 +68,7 @@ title: Display on 2D Map
 ```
 
 ## Quiz
-```json
+```
 {
 quiz_id*	string($string)
 name*	string($string)
@@ -86,7 +86,7 @@ correct*	boolean
 ```
 
 ## Media
-```json
+```
 {
 media_id*	string
 title: Media Id
