@@ -22,4 +22,5 @@ We decided to look at FastAPI and Spring because more team members are familiar 
 
 # Implementations
 [Stack 1 implementation is available here](https://github.com/randomunrandom/corona_travel/tree/main/Task10/stack1_impl/hackaton-main)
+
 [Stack 2 implementation is available here](https://github.com/randomunrandom/corona_travel/tree/main/Task10/stack2_impl/Corona)
