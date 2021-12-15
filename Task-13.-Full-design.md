@@ -37,7 +37,7 @@ pytest
 ![logic 2d map](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_2DMAP.drawio.png)
 
 ## API summary
-User Scenario 1: User opens 2D map to see places that he visited, user selects a place on a map
+User Scenario 1: User opens 2D map to see places that he/she can visit, user selects a place on a map and start his/her experience
 On a page map2D - GET /map/2D - get data for markers on 2D map, calls GET /place - (Choose destination)
 On a page edit_map/2D - GET /place - get all of places that will be displayed on map
 On a page edit_map/2D - POST /place - add data to 2D map
