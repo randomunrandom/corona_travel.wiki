@@ -1,15 +1,15 @@
 # Logical data model
 ## Class diagram for 2D Map Service
-![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_2DMAP.png)
+![] (https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_2DMAP.drawio.png)
 
 ## Class diagram for 3D Map Service
-![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_3DMAP.png)
+![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_3DMAP.drawio.png)
 
 ## Class diagram for Quiz Manager
-![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_QuizManager.png)
+![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_QuizManager.drawio.png)
 
 ## Class diagram for Fact Searcher
-![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_Fact%20searcher.png)
+![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_Fact%20searcher.drawio.png)
 
 # API summary
 ## 2D Map
