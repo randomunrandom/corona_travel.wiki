@@ -1,6 +1,6 @@
 # Logical data model
 ## Class diagram for 2D Map Service
-![] (https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_2DMAP.drawio.png)
+![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_2DMAP.drawio.png)
 
 ## Class diagram for 3D Map Service
 ![](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_3DMAP.drawio.png)
