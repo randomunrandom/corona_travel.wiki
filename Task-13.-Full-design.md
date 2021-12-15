@@ -2,7 +2,7 @@
 Our goal is to allow users to travel online from home via any device of their liking. They'll start by opening an app or a link and choosing a desired destination. After choosing a location, users can choose to view destination in 3D, look at some 3D photos or videos or learn some facts about the place.
 
 # Use case diagram
-![use case](https://github.com/randomunrandom/corona_travel/blob/main/Task5/use%20case.png)
+![use case](https://github.com/randomunrandom/corona_travel/blob/main/Task5/Use%20case_new%20version.png)
 
 # System architecture
 Most important principles within our architecture:
@@ -12,7 +12,7 @@ Most important principles within our architecture:
 * Easy to extend
 * Weak bounds
 
-![dfd](https://github.com/randomunrandom/corona_travel/blob/main/Task8/Physical%20DFD.png)
+![dfd](https://github.com/randomunrandom/corona_travel/blob/main/Task8/Physical%20DFD.drawio%20(2).png)
 
 # Solution stack
 ## Implementation
@@ -34,7 +34,7 @@ pytest
 
 # 2D Map servie
 ## Logical data model
-![logic 2d map](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_2DMAP.png)
+![logic 2d map](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_2DMAP.drawio.png)
 
 ## API summary
 User Scenario 1: User opens 2D map to see places that he visited, user selects a place on a map
@@ -46,7 +46,7 @@ On a page edit_map/2D - DELETE /place/{placeID} - remove marker from 2D map
 
 # 3D Map Service
 ## Logical data model
-![logic 3d map](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_3DMAP.png)
+![logic 3d map](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_3DMAP.drawio.png)
 
 ## API summary
 Scenario 2: User sees 3D Media, comes across some 3D markers with the info of a place, clicks on any point of the area. The map shows the views of the selected place in map.
@@ -58,7 +58,7 @@ On a page edit_map/3D - PUT /fact/{fact_id} - update a fact by id
 
 # Quiz manager service
 ## Logical data model
-![quiz manager logic](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_QuizManager.png)
+![quiz manager logic](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_QuizManager.drawio.png)
 
 ## API summary
 Scenario 5: User accepts the offer to have quiz. The system shows the list of questions for the quiz.
@@ -71,7 +71,7 @@ On a page /user/quiz - DELETE /user/{user_id}/quiz - remove personal quiz
 
 # Fact Searcher service
 ## Logical data model
-![fact searcher logical model](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_Fact%20searcher.png)
+![fact searcher logical model](https://github.com/randomunrandom/corona_travel/blob/main/Task11/DB_Fact%20searcher.drawio.png)
 
 ## API summary
 Scenario 7: Administrator decides to add new place to the app. He adds place to the database and in order to find facts for new place he requests fact searcher via API. Facts are saved in database with relevant attributes.
