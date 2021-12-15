@@ -1,6 +1,6 @@
 Welcome to the corona_travel wiki!
 
-Team name: `Everything is awesome`
+Team name: `Corona Travel`
 
 Team members:
 * Danil Kireev
