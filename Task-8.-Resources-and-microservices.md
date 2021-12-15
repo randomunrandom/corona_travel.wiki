@@ -2,10 +2,10 @@
 ![Event storming](https://github.com/randomunrandom/corona_travel/blob/main/Task8/Event%20storming.png)
 
 # Detailed class diagram
-![class diagram](https://github.com/randomunrandom/corona_travel/blob/main/Task8/Class%20Diagram.png)
+![class diagram](https://github.com/randomunrandom/corona_travel/blob/main/Task8/Class%20Diagram%20Finalo4ka.drawio.png)
 
 # Service diagram (physical dfd)
-![dfd](https://github.com/randomunrandom/corona_travel/blob/main/Task8/Physical%20DFD.png)
+![dfd](https://github.com/randomunrandom/corona_travel/blob/main/Task8/Physical%20DFD.drawio%20(2).png)
 
 # Traceability
 | Microservice  | Resource            | Domain classes                                    | Use case            |
