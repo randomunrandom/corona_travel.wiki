@@ -110,6 +110,6 @@ Solution: use observer
 ![complexity](https://github.com/randomunrandom/corona_travel/blob/main/Task13/Complexity.png)
 
 ## Service dependency metrics
-![dependency metrics](https://github.com/randomunrandom/corona_travel/blob/main/Task13/Dependency%20metrics.png)
+![dependency metrics]
 
 
